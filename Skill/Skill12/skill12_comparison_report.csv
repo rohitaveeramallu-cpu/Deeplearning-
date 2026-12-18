@@ -1,0 +1,9 @@
+Metric,Value
+Maximum Error,0.003356934
+Mean Error,2.5605377e-06
+RMSE,3.363828e-05
+Numerical Agreement,TRUE
+PyTorch Detections,31
+ONNX Detections,31
+Matched Detections,31
+Detection Agreement (%),100
